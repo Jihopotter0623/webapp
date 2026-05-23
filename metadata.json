@@ -1,0 +1,6 @@
+{
+  "name": "My Robot Sirius",
+  "description": "Building robot, and coding. An interactive portfolio showcasing robotic projects, design concepts, and system controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
